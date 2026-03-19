@@ -1,0 +1,21 @@
+{
+    "bucket_name" : "my-bucket",
+    "source":{
+        "file_path": "path/to/source/file",
+        "folder_path": "path/to/source/folder"
+    },
+    "destination":{
+        "file_path": "path/to/destination/file",
+        "folder_path": "path/to/destination/folder"
+    },
+    "tags":[
+        {
+            "key": "tag-key",
+            "new_value": "tag-value"
+        },
+        {
+            "key": "tag-key2",
+            "new_value": "tag-value2"
+        }
+    ]
+}

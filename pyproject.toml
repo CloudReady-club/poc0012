@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "poc001"
+version = "0.1.0"
+description = "POC Lambda package"
+readme = "README.md"
+requires-python = ">=3.8"
+authors = [ { name = "you" } ]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["lambda_fn*"]
+
+[tool.setuptools.package-data]
+"lambda_fn" = ["schema.json"]
+
+[project.optional-dependencies]
+testing = ["pytest"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
